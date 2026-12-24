@@ -43,7 +43,7 @@ Learn to govern production data platforms and ML systems on Databricks. This cou
 1. Sign up for a [Databricks workspace](https://www.databricks.com/try-databricks) (Unity Catalog enabled by default on new workspaces)
 2. Clone this repository:
    ```bash
-   git clone https://github.com/alfredodeza/databricks-governance.git
+   git clone https://github.com/paiml/databricks-governance.git
    ```
 3. Upload example files from `examples/` to your Databricks workspace
 4. Run SQL examples in a SQL warehouse or attach Python notebooks to a cluster
@@ -99,8 +99,6 @@ Learn to govern production data platforms and ML systems on Databricks. This cou
 - [Lesson 3.1 – Lakehouse Monitoring](./examples/monitoring/) — Table monitors and anomaly alerting
 - [Lesson 3.3 – ML Model Monitoring](./examples/ml-monitoring/) — Drift detection and retraining triggers
 - [Lesson 3.6 – Secrets Management](./examples/secrets/) — Secret scopes, Key Vault, and Secrets Manager
-
-See the full [course outline](./course_outline.md) for detailed lesson breakdowns.
 
 ---
 
